@@ -8,14 +8,7 @@
 
 ## Hi, I'm Calvin ♛
 
-I'm a backend & cloud engineer who likes building reliable pipelines and tools that make infrastructure less painful.
-
-Most of my work lives around GCP and AWS: BigQuery, Cloud Functions, Terraform, and CI/CD. Lately I've been building CRM and messaging pipelines, and after hours I fall down the rabbit hole making small mobile games.
-
-```
-by day:   building CRM & messaging pipelines on GCP
-by night: Alice in Chessland, an endless runner in Godot 4
-```
+Backend & cloud engineer by day. By night I make small mobile games with a team of AI bots.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=calvin-apx&theme=transparent&title_color=7A1F2E&text_color=8A6F6A&icon_color=C9A24A&chart_color=C9A24A" alt="Profile details" />
@@ -28,30 +21,12 @@ by night: Alice in Chessland, an endless runner in Godot 4
 
 ### What I build
 
-- Serverless backends with GCP Cloud Functions and AWS Lambda
-- Data pipelines and analytics on BigQuery
-- Multi-cloud infrastructure as code with Terraform
-- Internal tools like [check-gcp-logger](https://github.com/calvin-apx/check-gcp-logger), a local app for browsing Cloud Functions logs, BigQuery, Firestore and Scheduler
-
-### Down the rabbit hole: games
-
-- **Alice in Chessland** (in progress): a landscape endless runner made in Godot 4. Alice sprints across a giant chessboard, jumps pawns, smashes queens with a mallet, bounces on mushrooms and dodges a pocket-watch-throwing rabbit, while a grinning cat watches from the wall.
-- [**Jelly Drift**](https://github.com/calvin-apx/coral-hop): a one-tap reef flyer for iOS and Android.
-
-### The bot team
-
-Alice in Chessland is built with a small studio of Claude agents: a team lead, a designer, a programmer and a tester. They hand work to each other and report back to me.
+- **Cloud:** serverless backends, BigQuery pipelines and Terraform on GCP and AWS
+- **Games:** **Alice in Chessland** (in progress, Godot) and [Jelly Drift](https://github.com/calvin-apx/coral-hop)
 
 <p align="center">
   <img src="bot-team.svg" width="100%" alt="Robot teammates joined by arrows: owner, coordinator, team lead, game designer, game programmer and QA tester, with speech bubbles passing messages" />
 </p>
-
-### Current interests
-
-- Backend architecture and clean API design
-- Cloud cost and reliability
-- CI/CD and DevOps automation
-- Game feel: animation, timing and making things fun to touch
 
 ### Toolbox
 
