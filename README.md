@@ -38,6 +38,14 @@ by night: Alice in Chessland, an endless runner in Godot 4
 - **Alice in Chessland** (in progress): a landscape endless runner made in Godot 4. Alice sprints across a giant chessboard, jumps pawns, smashes queens with a mallet, bounces on mushrooms and dodges a pocket-watch-throwing rabbit, while a grinning cat watches from the wall.
 - [**Jelly Drift**](https://github.com/calvin-apx/coral-hop): a one-tap reef flyer for iOS and Android.
 
+### The bot team
+
+Alice in Chessland is built with a small studio of Claude agents: a team lead, a designer, a programmer and a tester. They hand work to each other and report back to me.
+
+<p align="center">
+  <img src="bot-team.svg" width="100%" alt="Robot teammates joined by arrows: owner, coordinator, team lead, game designer, game programmer and QA tester, with speech bubbles passing messages" />
+</p>
+
 ### Current interests
 
 - Backend architecture and clean API design
