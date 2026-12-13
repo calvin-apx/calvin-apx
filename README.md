@@ -11,12 +11,7 @@
 Backend & cloud engineer by day. By night I make small mobile games with a team of AI bots.
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=calvin-apx&theme=transparent&title_color=7A1F2E&text_color=8A6F6A&icon_color=C9A24A&chart_color=C9A24A" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=calvin-apx&theme=transparent&title_color=7A1F2E&text_color=8A6F6A&icon_color=C9A24A" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=calvin-apx&theme=transparent&title_color=7A1F2E&text_color=8A6F6A&icon_color=C9A24A" alt="Top languages by repo" />
+  <img src="stats.svg" width="100%" alt="GitHub stats: 5.8k contributions in the last 12 months peaking at 2,740 in September, 2,030 commits this year, 1,254 pull requests, 65 issues, 12 stars, 7 public repos; top languages JavaScript, Java and PHP" />
 </p>
 
 ### What I build
