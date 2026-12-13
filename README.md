@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
-    <img src="banner-light.png" width="100%" alt="Alice swinging her mallet at a chess queen while a grinning cat watches">
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img src="banner-light.svg" width="100%" alt="Alice dancing with her mallet on a chessboard floor beside five dancing robots, while a grinning cat fades in">
   </picture>
 </p>
 
